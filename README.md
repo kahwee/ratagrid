@@ -68,13 +68,13 @@ prepared release. [Method, triggers and baseline policy](docs/BENCHMARKS.md).
 
 <!-- github-benchmarks:start -->
 
-Measured 2026-11-23 on GitHub-hosted runners at [`a6fba8a`](https://github.com/kahwee/ratagrid/commit/a6fba8affef4a83d0d3c858b2339aeb801e38e45). [Workflow and logs](https://github.com/kahwee/ratagrid/actions/runs/45267841393/attempts/1) · [Raw CSV/JSON](docs/benchmarks/github/runs/45267841393-1).
+Measured 2026-11-30 on GitHub-hosted runners at [`a200061`](https://github.com/kahwee/ratagrid/commit/a200061a6797074ffb0ea4e9226e2707b59eeb53). [Workflow and logs](https://github.com/kahwee/ratagrid/actions/runs/46527292054/attempts/1) · [Raw CSV/JSON](docs/benchmarks/github/runs/46527292054-1).
 
 | Runner | 1M draw | 1M numeric sort | 1M: 50 large moves + draw | 100M virtual / 50 resident draw | Fresh / warm Cargo stages |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| ubuntu-24.04 (x86_64) | 0.144 ms | 207.774 ms | 19.797 ms | 0.137 ms | 31.22 s / 2.58 s |
-| macos-15 (arm64) | 0.106 ms | 102.952 ms | 19.271 ms | 0.101 ms | 37.96 s / 3.66 s |
-| windows-2025 (AMD64) | 0.123 ms | 161.147 ms | 17.723 ms | 0.121 ms | 39.87 s / 3.83 s |
+| ubuntu-24.04 (x86_64) | 0.087 ms | 96.027 ms | 96.835 ms | 0.084 ms | 22.85 s / 1.79 s |
+| macos-15 (arm64) | 0.101 ms | 81.103 ms | 17.333 ms | 0.090 ms | 24.33 s / 2.11 s |
+| windows-2025 (AMD64) | 0.167 ms | 211.273 ms | 28.839 ms | 0.160 ms | 48.61 s / 4.35 s |
 
 Release-mode, in-memory runtime medians from three process runs; terminal I/O and real database/network work excluded. Build timings cover Clippy, tests, doctests and rustdoc with pre-fetched dependencies; setup and release compilation excluded. Fresh/warm build figures are medians of two runs each. Compare within a platform; hosted hardware/load varies.
 
