@@ -1,0 +1,149 @@
+{
+  "measured_at_utc": "2026-12-15T06:36:45.097791+00:00",
+  "source_commit": "b305838b701449ff342edc10eafb96c00a1672c7",
+  "cargo_lock_sha256": "be6e49b6a51308d1563d14f3a27ec015fc8a8e6aa8280328cb0236e373d27b5f",
+  "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "logical_cpus": 3,
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5",
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "profiles": {
+    "baseline": {
+      "CARGO_PROFILE_DEV_DEBUG": "2",
+      "CARGO_PROFILE_TEST_DEBUG": "2",
+      "CARGO_INCREMENTAL": "1"
+    },
+    "lean-ci": {
+      "CARGO_PROFILE_DEV_DEBUG": "1",
+      "CARGO_PROFILE_TEST_DEBUG": "1",
+      "CARGO_INCREMENTAL": "0"
+    }
+  },
+  "selected_profiles": [
+    "lean-ci"
+  ],
+  "requested_samples": 2,
+  "requested_warm_runs": 1,
+  "stages": {
+    "clippy": [
+      "cargo",
+      "clippy",
+      "--all-targets",
+      "--locked",
+      "--offline",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "tests": [
+      "cargo",
+      "test",
+      "--all-targets",
+      "--locked",
+      "--offline"
+    ],
+    "doctests": [
+      "cargo",
+      "test",
+      "--doc",
+      "--locked",
+      "--offline"
+    ],
+    "rustdoc": [
+      "cargo",
+      "doc",
+      "--no-deps",
+      "--locked",
+      "--offline"
+    ]
+  },
+  "method": "Sequential fresh target directories; alternating profile order; warm repeats keep every artifact. Registry already populated; offline. Release and setup excluded unless requested.",
+  "trials": [
+    {
+      "profile": "lean-ci",
+      "sample": 1,
+      "runs": [
+        {
+          "cache": "cold",
+          "repeat": 0,
+          "seconds": {
+            "clippy": 17.6905,
+            "tests": 15.6564,
+            "doctests": 1.3719,
+            "rustdoc": 3.389
+          },
+          "total_seconds": 38.1078,
+          "artifact_bytes": 340944761
+        },
+        {
+          "cache": "warm",
+          "repeat": 1,
+          "seconds": {
+            "clippy": 0.1837,
+            "tests": 1.4054,
+            "doctests": 0.8916,
+            "rustdoc": 0.0762
+          },
+          "total_seconds": 2.5569,
+          "artifact_bytes": 340944761
+        }
+      ]
+    },
+    {
+      "profile": "lean-ci",
+      "sample": 2,
+      "runs": [
+        {
+          "cache": "cold",
+          "repeat": 0,
+          "seconds": {
+            "clippy": 11.5859,
+            "tests": 13.2266,
+            "doctests": 1.2127,
+            "rustdoc": 2.9796
+          },
+          "total_seconds": 29.0048,
+          "artifact_bytes": 340944761
+        },
+        {
+          "cache": "warm",
+          "repeat": 1,
+          "seconds": {
+            "clippy": 0.2065,
+            "tests": 1.579,
+            "doctests": 1.0984,
+            "rustdoc": 0.1089
+          },
+          "total_seconds": 2.9928,
+          "artifact_bytes": 340944761
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "lean-ci": {
+      "cold": {
+        "samples": 2,
+        "median_seconds": 33.5563,
+        "median_artifact_bytes": 340944761.0,
+        "median_stage_seconds": {
+          "clippy": 14.6382,
+          "tests": 14.4415,
+          "doctests": 1.2923,
+          "rustdoc": 3.1843
+        }
+      },
+      "warm": {
+        "samples": 2,
+        "median_seconds": 2.7748,
+        "median_artifact_bytes": 340944761.0,
+        "median_stage_seconds": {
+          "clippy": 0.1951,
+          "tests": 1.4922,
+          "doctests": 0.995,
+          "rustdoc": 0.0925
+        }
+      }
+    }
+  }
+}
