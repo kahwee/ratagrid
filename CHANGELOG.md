@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Update the pinned Rust toolchain GitHub Action to the current upstream commit.
+
 - Update the development and CI toolchain to Rust 1.100.1 and refresh Cargo dependencies; retain Rust 1.99 as the minimum supported version.
 - Attach the terminal smoke-test process to its pseudo-terminal so its requested dimensions are honoured.
 

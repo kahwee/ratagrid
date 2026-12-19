@@ -16,7 +16,7 @@ Terminal smoke tests run after Linux release examples are built.
 
 ## Verified pins
 
-Verified against upstream stable releases on 2026-10-28. All external actions use
+Verified against upstream stable releases on 2026-12-18. All external actions use
 immutable SHA pins. The Rust action is pinned to current `master` history, as
 required by its [pinning guidance](https://github.com/dtolnay/rust-toolchain#choice-of-full-length-commit-sha),
 with an explicit compiler input. Generated `stable` branch commits are unsuitable
@@ -29,7 +29,7 @@ for durable SHA pins.
 | [actions/upload-artifact](https://github.com/actions/upload-artifact) | [v7.0.2](https://github.com/actions/upload-artifact/releases/tag/v7.0.2) | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` |
 | [actions/download-artifact](https://github.com/actions/download-artifact) | [v8.0.2](https://github.com/actions/download-artifact/releases/tag/v8.0.2) | `9000827ccba6bdab643e8b6fd33ac0654aef8333` |
 | [Swatinem/rust-cache](https://github.com/Swatinem/rust-cache) | [v2.9.3](https://github.com/Swatinem/rust-cache/releases/tag/v2.9.3) | `d1527c8f67ef9af357290475d4af4b0fab8f12e0` |
-| [dtolnay/rust-toolchain](https://github.com/dtolnay/rust-toolchain) | [master](https://github.com/dtolnay/rust-toolchain/commit/683b588c487a69d01f6c6ddf40f036ff682cc2c8) | `683b588c487a69d01f6c6ddf40f036ff682cc2c8` |
+| [dtolnay/rust-toolchain](https://github.com/dtolnay/rust-toolchain) | [master](https://github.com/dtolnay/rust-toolchain/commit/d915a31d3cb64096b97269d1c7dd6373c82e7d31) | `d915a31d3cb64096b97269d1c7dd6373c82e7d31` |
 | [rust-lang/crates-io-auth-action](https://github.com/rust-lang/crates-io-auth-action) | [v1.0.6](https://github.com/rust-lang/crates-io-auth-action/releases/tag/v1.0.6) | `3268eb413133e2960fa4ae0e963ca76380c54cd9` |
 
 ## Publishing boundary
