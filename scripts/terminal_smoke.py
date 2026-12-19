@@ -33,8 +33,12 @@ class Session:
         fcntl.ioctl(slave, termios.TIOCSWINSZ, struct.pack("HHHH", height, width, 0, 0))
         capture_env = dict(os.environ, TERM="xterm-256color")
         capture_env.pop("NO_COLOR", None)  # Exercise theme colors even in a colorless CI shell.
+        def attach_terminal():
+            os.setsid()
+            fcntl.ioctl(0, termios.TIOCSCTTY, 0)
+
         self.process = subprocess.Popen([str(binary), *args], stdin=slave, stdout=slave, stderr=slave,
-                                        env=capture_env, cwd=ROOT)
+                                        env=capture_env, cwd=ROOT, preexec_fn=attach_terminal)
         os.close(slave)
         self.screen = pyte.Screen(width, height)
         self.stream = pyte.ByteStream(self.screen)
