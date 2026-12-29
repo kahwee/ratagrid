@@ -43,7 +43,7 @@ The [performance report](PERFORMANCE.md) and raw CSV predate this cleanup and re
 - Added `.sortable_external()` for source-only columns, avoiding unused comparator callbacks. Owned grids safely ignore source-only sortability.
 - Replaced the entire README embedded in rustdoc with a focused crate overview and explicit links. Rustdoc no longer depends on repository-relative screenshot URLs.
 - Excluded screenshots, benchmark captures, CI files and smoke scripts from the Cargo archive.
-- Added the Unix terminal smoke test to Linux CI and expanded the then-current Rust 1.88 job to all targets (historical; current CI pins Rust 1.99.1).
+- Added the Unix terminal smoke test to Linux CI and expanded the then-current Rust 1.88 job to all targets (historical; current CI pins Rust 1.101.0).
 - Removed generated ignore-file commentary and consolidated the development changelog; the 0.1.0 changelog records those changes.
 
 ## Verification

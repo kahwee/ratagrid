@@ -6,7 +6,7 @@ a self-contained mouse integration.
 
 ## Try it
 
-Run these commands in your terminal. Rust 1.99.1 is required; [rustup](https://rustup.rs) is one way to install it. The public checkout can be cloned over HTTPS.
+Run these commands in your terminal. Rust 1.99 or later is required; [rustup](https://rustup.rs) is one way to install it. The public checkout can be cloned over HTTPS.
 
 For a new checkout:
 
@@ -264,7 +264,7 @@ The grid supports single-column sorting, keyed cursor/row selection, ranges, fil
 
 See [contributing](../CONTRIBUTING.md) for required checks and generated documentation, [media tooling](MEDIA.md) for terminal smoke tests, and the historical [adversarial review](REVIEW.md) for reproduced defects and remaining limits.
 
-GitHub Actions tests Rust 1.99.1 on Linux, macOS and Windows. Linux also runs the real-terminal smoke test.
+GitHub Actions tests Rust 1.101.0 on Linux, macOS and Windows. Linux also runs the real-terminal smoke test.
 
 ## License
 

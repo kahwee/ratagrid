@@ -19,7 +19,7 @@ checks and verifies packages; it never commits, pushes, tags or uploads.
 
 ## Setup and availability
 
-Use the pinned Rust 1.99.1 toolchain and Python 3.11+ (CI uses tested 3.15.2). On Linux, run the
+Use the pinned Rust 1.101.0 toolchain and Python 3.11+ (CI uses tested 3.15.2). On Linux, run the
 helper with Python that has the terminal smoke dependency installed:
 
 ```sh
